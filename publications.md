@@ -8,6 +8,8 @@ Lab member names in **bold**
 
 ### 2026
 
+- [*Oral and systemic immune phenotype stratification reveals heterogenity in immune-microbiome associations in children across perinatal HIV exposure groups*](). IJ Abulude, A Ilada, **AE Mann**, S Singh, P Fitzgerald-Bocarsly, E Osagie, P Akhigbe, P Okoh-Aihe, A Kumar, O Obuekwe, VP Richards, MO Coker. *In Press*. 2026 
+
 - [*The oral microbiome of King Richard III of England*](https://onlinelibrary.wiley.com/doi/10.1002/ajpa.70350). IM Velsko, A Hübner, Z Fagernäs, J Fellows Yates, **AE Mann**, C Hofman, AT Ozga, CM Lewis Jr., C Speller, S Fiddyment, M Francken, J Wahl, J Krause, A Radini, T King, C Warinner. *American Journal of Biological Anthropology*. 2026 
 
 <hr>
