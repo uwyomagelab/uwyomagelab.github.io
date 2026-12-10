@@ -27,31 +27,35 @@ style="font-size:25px;padding-left:5px;padding-right:5px"></i></a>
 
 <hr>
 
-<img align="right" height="200" src="/assets/img/lainieevers.jpg"> 
-**Alaina Evers, PhD Student** 
+<img align="right" height="200" src="/assets/img/lainieevers.jpg"> **Alaina Evers, PhD Student** 
 <br/>
 <br/>I am a bioarchaeologist with interests in human osteology, mortuary archaeology, and ancient DNA. My past research focuses have been on how skeletal remains can reveal information about past health, diet, and lived experiences. I am particularly interested in combining osteological and genetic analyses to reconstruct the lifeways of past populations. In addition to research, I am committed to repatriation efforts and to promoting justice for the deceased through ethical engagement with human remains.
 
-<hr style="border-top: 3px solid #ccc; margin: 30px 0;">
+<hr>
 
 <img align="right" height="200" src="/assets/img/eddy.jpeg"> 
 **Michaela Eddy, MA Student** 
 <br/>
 <br/>I am a masters student in Human Nutrition and Food Science at the University of Wyoming. I earned dual, concurrent Bachelor of Sciences degrees in Human Nutrition and Honors, along with Bachelors of Arts degrees in International Studies and Religious Studies. My long-term goal is to continue into doctoral study and a career in research and healthcare, with interests spanning nutrigion, neuroscience, microbiome, health behavior, longevity, and cultural perspectives of health.
 
-<hr style="border-top: 3px solid #ccc; margin: 30px 0;">
+<hr>
 
 **Holly Ward, Undergraduate Research Assistant and McNair Scholar** 
 <br/>
 <br/>I am an undergraduate student working towards a bachelor's degree in Anthropology. Presently, I am learning more about DNA, extraction processes, and how DNA is best preserved for greater yield. I am interested in taphonomic changes to human remains, osteology and skeletal variations, criminal investigations into missing and unidentified persons and - unrelated to all the above - taking pictures of flowers around town. 
 
-<hr style="border-top: 3px solid #ccc; margin: 30px 0;">
+<hr>
+
+**Allyson Cardine, Undergraduate Research Assistant and Wyoming Research Scholar** 
+<br/>
+<br/>
 
 ## Former Lab Members
 
 <hr style="border-top: 3px solid #ccc; margin: 30px 0;">
 
 *Sarah Cruser, Summer Student Research Assistant*
+<hr>
 
 *Sophia Eberts, M.A.*
 <br/> Sophia is now a PhD student at the University of Illinois Urbana-Champaign
@@ -59,5 +63,5 @@ style="font-size:25px;padding-left:5px;padding-right:5px"></i></a>
 
 *DJ Lueloff, B.A.*
 <br/> DJ is now working as a postbaccalaureate research assistant at the Oklahoma Medical Research Foundation
-<hr>
+
 
